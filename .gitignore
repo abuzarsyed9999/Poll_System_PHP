@@ -1,0 +1,18 @@
+# Node modules (frontend)
+frontend/node_modules/
+frontend/.env
+frontend/build/
+
+# PHP vendor (if any)
+backend/vendor/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# Logs
+*.log
